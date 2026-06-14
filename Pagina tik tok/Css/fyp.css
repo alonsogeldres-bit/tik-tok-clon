@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color: white;
+    overflow:hidden;
+}
+
+.contenedor{
+    height:100vh;
+    overflow-y:scroll;
+    scroll-snap-type:y mandatory;
+    scroll-behavior:smooth;
+}
+
+
+.slide{
+    position:relative;
+    height:100vh;
+    scroll-snap-align:start;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+video{
+    height:85vh;
+    width:calc(85vh * 9 / 16);
+    object-fit:contain;
+    border-radius: 60px;
+}
+
+.acciones{
+    position:absolute;
+
+    right:10px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.acciones button{
+    background:none;
+    border:none;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    cursor:pointer;
+}
+
+.acciones svg{
+    width:40px;
+    height:40px;
+
+    fill:white;
+}
+
+.acciones span{
+    margin-top:5px;
+    font-size:14px;
+}
+
+.like-button.liked svg{
+    fill:red;
+}
+
+.save-button.saved svg{
+    fill:gold;
+}
+
+.video-container{
+    background-color: black;
+    position:relative;
+    display:flex;
+    align-items:center;
+    border-radius:67px;
+}
+
+.perfil-button{
+    width:45px;
+    height:45px;
+
+    border-radius: 50px;
+    border: 1px solid rgb(255, 255, 255) !important;
+    overflow:hidden;
+    cursor:pointer;
+
+    padding:0;
+}
+
+.perfil-button img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.bottom-nav{
+    position:absolute;
+
+    border-radius: 20px;
+    bottom:0;
+    top: 808px;
+    left: 39.5%;
+    background-color: black;
+    width:20%;
+    height:50px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+}
+
+.nav-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration: none;
+    color:white;
+    font-size:20px;
+
+    cursor:pointer;
+}
+
+.nav-item span{
+    font-size:10px;
+    margin-top:2px;
+    color: rgb(255, 255, 255);
+}
+
+.nav-item.active{
+    color:#ffffff;
+    text-decoration: none;
+}
+
+.plus{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.bottom-nav{
+    gap:12px;
+}
+
+.nav-item{
+    width:45px;
+}
+
+.info-video{
+    position:absolute;
+    bottom:100px;
+    left:25px;
+
+    color:white;
+    max-width:70%;
+
+    z-index:2;
+}
+
+.info-video h3{
+    font-size:23px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.info-video p{
+    font-size:17px;
+    line-height:1.4;
+}

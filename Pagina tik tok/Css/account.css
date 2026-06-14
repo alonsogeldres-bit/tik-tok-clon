@@ -1,0 +1,266 @@
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+.phone-frame {
+  width: 320px;
+  height: 700px;
+  background: #ffffff;
+  border-radius: 36px;
+  border: 2px solid #222;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 6px #111, 0 24px 48px rgba(0,0,0,0.35);
+}
+
+/* ===== LOGIN SCREEN ===== */
+.login-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.status-bar {
+  height: 44px;
+  padding: 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.time {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  color: #000;
+  border-radius: 50%;
+  transition: background 0.15s;
+}
+
+.back-btn:hover { background: #f0f0f0; }
+
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 30px;
+  gap: 0;
+}
+
+.tab {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 8px 4px 10px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #999;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.3;
+  transition: color 0.2s, border-color 0.2s;
+  outline: none;
+}
+
+.tab.active {
+  color: #000;
+  border-bottom-color: #000;
+}
+
+/* Form */
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+.input-field {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0 16px;
+  font-size: 14px;
+  color: #000;
+  background: #fafafa;
+  outline: none;
+  margin-bottom: 15px;
+  transition: border-color 0.2s;
+}
+
+.input-field:focus {
+  border-color: #000;
+  background: #fff;
+}
+
+.input-field::placeholder { color: #bbb; }
+
+.input-password-wrap {
+  position: relative;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.input-password-wrap .input-field {
+  margin-bottom: 0;
+  padding-right: 44px;
+}
+
+.toggle-pass {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.forgot-link {
+  font-size: 12px;
+  color: #555;
+  text-decoration: none;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+
+.forgot-link:hover { text-decoration: underline; }
+
+.login-submit {
+  width: 100%;
+  height: 46px;
+  background: #e8e8e8;
+  color: #999;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+  outline: none;
+}
+
+.login-submit.active {
+  background: #fe2c55;
+  color: #fff;
+}
+
+.login-submit:active { transform: scale(0.98); }
+
+/* Divider */
+.or-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 20px 0 16px;
+}
+
+.or-line { flex: 1; height: 1px; background: #e5e5e5; }
+.or-text { font-size: 12px; color: #999; }
+
+/* Social */
+.social-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.social-icon-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.social-icon-btn:hover { background: #f5f5f5; }
+.social-icon-btn:active { transform: scale(0.95); }
+
+.signup-row {
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+}
+
+.signup-row a { color: #fe2c55; text-decoration: none; font-weight: 600; }
+.signup-row a:hover { text-decoration: underline; }
+
+/* ===== Toast ===== */
+#toast {
+  display: none;
+  position: fixed;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 24px;
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  z-index: 9999;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(8px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}

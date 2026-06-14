@@ -1,0 +1,169 @@
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+/* ===== Phone Frame ===== */
+.phone-frame {
+  width: 320px;
+  min-height: 640px;
+  background: #ffffff;
+  border-radius: 36px;
+  border: 2px solid #222;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 6px #111, 0 24px 48px rgba(0,0,0,0.35);
+}
+
+/* ===== Status Bar ===== */
+.status-bar {
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px 4px;
+  flex-shrink: 0;
+}
+
+.time {
+  font-size: 12px;
+  font-weight: 700;
+  color: #000;
+}
+
+.status-icons {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+/* ===== Screens ===== */
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.screen.hidden {
+  display: none;
+}
+
+.screen-content {
+  flex: 1;
+  padding: 16px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+}
+
+/* ===== TikTok Logo ===== */
+.tiktok-logo {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+}
+
+/* ===== Headings ===== */
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 24px;
+  line-height: 1.5;
+  max-width: 230px;
+}
+
+/* ===== Auth Buttons (signup) ===== */
+.auth-btn {
+  width: 100%;
+  height: 46px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.15s, transform 0.1s;
+  outline: none;
+}
+
+.auth-btn:hover { background: #f5f5f5; }
+.auth-btn:active { transform: scale(0.98); }
+
+.btn-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.chevron-down {
+  width: 100%;
+  text-align: center;
+  margin: 4px 0 10px;
+  color: #bbb;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.terms {
+  font-size: 11px;
+  color: #888;
+  text-align: center;
+  line-height: 1.55;
+  margin-top: 14px;
+  max-width: 250px;
+}
+
+.terms a { color: #fe2c55; text-decoration: none; }
+.terms a:hover { text-decoration: underline; }
+
+.login-row {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+}
+
+.login-row a { color: #fe2c55; text-decoration: none; font-weight: 600; }
+.login-row a:hover { text-decoration: underline; }
+

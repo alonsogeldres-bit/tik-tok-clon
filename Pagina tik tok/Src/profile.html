@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil - TikTok</title>
+  <link rel="stylesheet" href="/Css/profile.css">
+</head>
+    <body>
+
+  <div class="wrapper">
+    <div class="phone-frame">
+
+      <!-- Status Bar -->
+      <div class="status-bar">
+        <span class="time">9:41</span>
+        <div class="status-icons">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
+            <rect x="0" y="4" width="3" height="8" rx="1" fill="#000"/>
+            <rect x="4.5" y="2.5" width="3" height="9.5" rx="1" fill="#000"/>
+            <rect x="9" y="0.5" width="3" height="11.5" rx="1" fill="#000"/>
+            <rect x="13.5" y="3" width="2" height="9" rx="1" fill="#000" opacity="0.3"/>
+          </svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
+            <path d="M8 3C10.2 3 12.1 3.9 13.5 5.3L15 3.8C13.2 2.1 10.7 1 8 1C5.3 1 2.8 2.1 1 3.8L2.5 5.3C3.9 3.9 5.8 3 8 3Z" fill="#000"/>
+            <path d="M8 6C9.5 6 10.9 6.6 11.9 7.7L13.4 6.2C12 4.8 10.1 4 8 4C5.9 4 4 4.8 2.6 6.2L4.1 7.7C5.1 6.6 6.5 6 8 6Z" fill="#000"/>
+            <circle cx="8" cy="10" r="1.5" fill="#000"/>
+          </svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none">
+            <rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="#000" stroke-opacity="0.35"/>
+            <rect x="2" y="2" width="16" height="8" rx="2" fill="#000"/>
+            <path d="M23 4V8C23.8 7.7 24.5 7 24.5 6C24.5 5 23.8 4.3 23 4Z" fill="#000" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Contenido -->
+      <div class="screen-content perfil-content">
+
+        <!-- Header -->
+        <div class="perfil-header">
+          <div class="perfil-header-left">
+            <!-- Ícono regalo (TikTok usa un ícono de app aquí) -->
+         <div class="perfil-app-icon">
+            <img src="/Asgets/Pictures/universidad-catolica-logo-0.webp" alt="ice frio hielo">
+        </div>
+          </div>
+          <div class="perfil-header-center">
+            <span class="perfil-username-title">Prietosixseven</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </div>
+          <div class="perfil-header-right">
+            <div class="perfil-notif">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+              <span class="notif-badge">25</span>
+            </div>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Avatar + info -->
+        <div class="perfil-avatar-section">
+          <div class="perfil-avatar-wrap">
+            <div class="perfil-avatar">
+              <!-- Foto de perfil simulada con iniciales -->
+              <div class="perfil-avatar-placeholder">
+                <img src="/Asgets/Pictures/francisco-prieto-300x300.jpg" alt="principito">
+              </div>
+            </div>
+            <div class="perfil-avatar-plus">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="3" stroke-linecap="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </div>
+
+          <p class="perfil-handle">@Prieto_plata</p>
+          <p class="perfil-bio-title">I love the money</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="perfil-stats">
+          <div class="perfil-stat">
+            <span class="stat-num">92</span>
+            <span class="stat-label">Following</span>
+          </div>
+          <div class="perfil-stat">
+            <span class="stat-num">291
+              <span class="stat-badge">+2</span>
+            </span>
+            <span class="stat-label">followers</span>
+          </div>
+          <div class="perfil-stat">
+            <span class="stat-num">1470</span>
+            <span class="stat-label">I like</span>
+          </div>
+        </div>
+
+        <!-- Botones de acción -->
+        <div class="perfil-actions">
+          <button class="perfil-btn perfil-btn-outline" id="btn-editar">Edit profile</button>
+          <button class="perfil-btn perfil-btn-outline" id="btn-compartir">Share profile</button>
+          <button class="perfil-btn perfil-btn-icon" id="btn-agregar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <line x1="19" y1="8" x2="19" y2="14"/>
+              <line x1="22" y1="11" x2="16" y2="11"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Bio -->
+        <div class="perfil-bio">
+          <p>$Compro las empanadas$.</p>
+            <div class="perfil-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="0 0 24 17">
+                    <path fill="red" d="M23.5 2.5s-.3-2-1.2-2.8c-1.1-1.2-2.4-1.2-3-1.3C16.6 0 12 0 12 0S7.4 0 4.7.4c-.6.1-1.9.1-3 1.3C.8.5.5 2.5.5 2.5S.2 4.8.2 7v2.1c0 2.2.3 4.5.3 4.5s.3 2 1.2 2.8c1.1 1.2 2.6 1.1 3.3 1.2C7.2 17 12 17 12 17s4.6 0 7.3-.4c.6-.1 1.9-.1 3-1.3.9-.8 1.2-2.8 1.2-2.8s.3-2.2.3-4.5V7c0-2.2-.3-4.5-.3-4.5zM9.7 11.5V5l6.6 3.3-6.6 3.2z"/>
+                </svg>
+                <a href="/Asgets/video/Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster).mp4" class="perfil-yt-link">YouTube</a>
+            </div>
+        </div>
+
+        <!-- Tabs de contenido -->
+        <div class="perfil-tabs">
+          <button class="perfil-tab active" id="ptab-videos">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </button>
+          <button class="perfil-tab" id="ptab-grid">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
+            </svg>
+          </button>
+          <button class="perfil-tab" id="ptab-lock">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </button>
+          <button class="perfil-tab" id="ptab-liked">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+          <button class="perfil-tab" id="ptab-repost">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+              <polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Grid de videos simulados -->
+        <div class="perfil-grid">
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v1"></div>
+            <span class="video-views">🎵 12.3K</span>
+          </div>
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v2"></div>
+            <span class="video-views">🎸 8.7K</span>
+          </div>
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v3"></div>
+            <span class="video-views">🎵 5.1K</span>
+          </div>
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v4"></div>
+            <span class="video-views">🎸 3.4K</span>
+          </div>
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v5"></div>
+            <span class="video-views">🎵 9.2K</span>
+          </div>
+          <div class="perfil-video-thumb">
+            <div class="video-thumb-bg v6"></div>
+            <span class="video-views">🎸 2.8K</span>
+          </div>
+        </div>
+        <div class="bottom-nav">
+          <a class="nav-item" href="/Src/fyp.html">
+          🏠
+            <span>Star</span>
+          </a>
+
+          <div class="nav-item">
+          👥
+            <span>Friends</span>
+          </div>
+
+          <a href="/Src/create.html" class="nav-item plus">
+           ➕
+          </a>
+
+          <a href="/Src/entry.html" class="nav-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            <span>Message</span>
+          </a>
+
+          <div class="nav-item active">
+        👤
+            <span>profile</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div id="avatar-overlay" class="hidden">
+  <div class="avatar-overlay-img">
+    <img src="/Asgets/Pictures/francisco-prieto-300x300.jpg" alt="principito">
+  </div>
+</div>
+
+  <div id="toast"></div>
+  <script src="/Js/profile.js"></script>
+</body>
+</html>

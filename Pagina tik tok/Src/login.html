@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Login</title>
+    <link rel="stylesheet" href="/Css/login.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="phone-frame">
+
+        <!-- Barra superior -->
+        <div class="status-bar">
+            <span>9:29</span>
+
+            <div class="status-right">
+                <span>92%</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+
+            <a class="icon-btn" href="/Index.html">
+                ←
+            </a>
+
+            <h1>Log in</h1>
+
+            <a class="icon-btn" href="https://www.tiktok.com/support">
+                ?
+            </a>
+
+        </div>
+
+        <!-- Tabs -->
+
+        <div class="tabs">
+
+            <button id="tab-phone" class="tab active">
+                Phone
+            </button>
+
+            <button id="tab-email" class="tab">
+                Email
+            </button>
+
+        </div>
+
+        <!-- Phone Form -->
+
+        <div id="phone-form" class="form-area">
+
+            <div class="input-box phone-box">
+
+                <span class="country">
+                    CL +56
+                </span>
+
+                <span class="separator"></span>
+
+                <input
+                    id="phone"
+                    type="text"
+                    maxlength="9"
+                    placeholder="Phone number">
+
+            </div>
+
+        </div>
+
+        <!-- Email Form -->
+
+        <div id="email-form" class="form-area hidden">
+
+            <div class="input-box">
+
+                <input
+                    id="email"
+                    type="text"
+                    placeholder="Email">
+
+            </div>
+
+        </div>
+
+        <!-- Espacio -->
+        <div class="spacer"></div>
+
+
+        <!-- Botón -->
+        
+            <button href="/Src/profile.html"
+                id="continueBtn" 
+                class="continue-btn"
+                disabled>
+
+                Continue
+
+            </button>
+
+    </div>
+
+</div>
+
+<script src="/Js/login.js"></script>
+
+</body>
+</html>

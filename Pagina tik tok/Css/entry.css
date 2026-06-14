@@ -1,0 +1,254 @@
+/* ===== Reset ===== */
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    min-height:100vh;
+    background:#f0f0f0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+}
+
+.wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== Phone Frame ===== */
+
+.phone-frame {
+  width: 320px;
+  height: 750px;
+  background: #ffffff;
+  border-radius: 36px;
+  border: 2px solid #222;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 6px #111, 0 24px 48px rgba(0,0,0,0.35);
+}
+
+/* ===== Status Bar ===== */
+
+.status-bar{
+    background:#000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:10px 20px 5px;
+    font-size:12px;
+    font-weight:700;
+}
+
+/* ===== Screen ===== */
+
+.screen{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    background:#000;
+    color:white;
+}
+
+/* ===== Header ===== */
+
+.header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    padding:12px;
+    border-bottom:1px solid #181818;
+}
+
+.header h2{
+    font-size:22px;
+    font-weight:700;
+}
+
+.search{
+    position:absolute;
+    right:16px;
+    font-size:20px;
+}
+
+/* ===== Stories ===== */
+
+.stories{
+    display:flex;
+    gap:12px;
+    overflow-x:auto;
+    padding:15px 10px;
+}
+
+.story{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-width:70px;
+    text-decoration: none;
+    
+}
+
+.story img,
+.story-avatar{
+    width:62px;
+    height:62px;
+    border-radius:50%;
+}
+
+.story img{
+    border:3px solid #25F4EE;
+    object-fit:cover;
+}
+
+.story-avatar{
+    background:#fff;
+    color:#25F4EE;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+}
+
+.story span{
+    margin-top:6px;
+    font-size:12px;
+}
+
+/* ===== Activity ===== */
+
+.section{
+    padding:0 10px;
+}
+
+.activity-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:10px 0;
+}
+
+.activity-icon{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+}
+
+.followers{
+    background:#23a8ff;
+}
+
+.likes{
+    background:#ff2d75;
+}
+
+.activity-card h3{
+    font-size:16px;
+}
+
+.activity-card p{
+    color:#999;
+    font-size:13px;
+}
+
+/* ===== Chats ===== */
+
+.chat-list{
+    flex:1;
+    overflow-y:auto;
+}
+
+.chat{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 12px;
+    border-bottom:1px solid #121212;
+    cursor:pointer;
+}
+
+.chat:hover{
+    background:#111;
+}
+
+.chat img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.chat-info{
+    flex:1;
+}
+
+.chat-info h4{
+    font-size:17px;
+}
+
+.chat-info p{
+    color:#888;
+    margin-top:4px;
+    font-size:13px;
+}
+
+.camera{
+    font-size:24px;
+    color:#ddd;
+    text-decoration: none;
+}
+
+/* ===== Bottom Nav ===== */
+
+.bottom-nav{
+    height:65px;
+    border-top:1px solid #222;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    background:#000;
+}
+
+.nav-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-size:11px;
+    color:#999;
+    text-decoration: none;
+}
+
+.nav-item.active{
+    color:white;
+}
+
+.plus{
+    font-size:22px;
+    color:white;
+}
+
+/* ===== Toast ===== */
+
+#toast{
+    position:fixed;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#111;
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+    display:none;
+}
